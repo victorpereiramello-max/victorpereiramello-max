@@ -7,5 +7,7 @@ As 5 coisas de Victor Hugo e uma {Final}
 2. Eu tenho 16 anos e estou no 1} ano do [ENSÍNO MÉDIO] e quero terminar o colégio e a faculdade e {ser professor de várias matérias}
 3. Eu sou inteligente, gosto muito de estudar e aprender 
 4. Eu amo muito a natureza e (DEUS O NOSSO CRIADOR E SEU ABENÇOADO 
-5. Eu quero mudar a vida: ter coisas boas{gentil, educação, bondade, "conhecimento de toda vida"}
+5. Eu quero mudar a vida: ter coisas boas{gentil, educação, bondade, "conhecimento de toda vida"
+
+
 ![](https://media.tenor.com/Nox0vyfB_roAAAAM/barbara-labres-labres.gif)
